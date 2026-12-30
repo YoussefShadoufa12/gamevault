@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1040386563617",
+    "project_id": "gamevault-6caf4",
+    "storage_bucket": "gamevault-6caf4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1040386563617:android:986bbdd71b7f9ddc2f0d60",
+        "android_client_info": {
+          "package_name": "com.example.gamevault"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1040386563617-r8uon6lk8k4i205go52plqa85mk4mnol.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.gamevault",
+            "certificate_hash": "e6e1e8dfd4b8f7bd2db942bdf7918ce75291c03c"
+          }
+        },
+        {
+          "client_id": "1040386563617-tf25bc5mj691n5gcn0ehlvnccepjutvq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBu_Hnr-RmLcrXurGWuRcm5Z5LciQQmdgA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1040386563617-tf25bc5mj691n5gcn0ehlvnccepjutvq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
